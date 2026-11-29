@@ -1,0 +1,173 @@
+{
+ "date": "2026-11-30",
+ "network": "gogoro",
+ "total": 4041,
+ "active": 4002,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 7,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "00faa621-e047-465f-9fdc-0358f7148fb7",
+   "rid": "TW3008004B",
+   "name": "全家新竹金元寶店站B",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-11-30T06:00:00Z",
+    "end": "2026-11-30T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "42e3813c-6f04-47ad-91ae-a0c7ba614787",
+   "rid": "TW6325102A",
+   "name": "中油李斯特加油站",
+   "city": "雲林縣",
+   "district": "虎尾鎮",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-11-29T06:00:00Z",
+    "end": "2026-11-30T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "4a0a384b-53c9-400f-99c7-952a4583aa59",
+   "rid": "TW8045301B",
+   "name": "全聯鼓山明誠店站B",
+   "city": "高雄市",
+   "district": "鼓山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 5
+   },
+   "maint": {
+    "reason": 5,
+    "start": "2026-12-29T01:00:00Z",
+    "end": "2026-12-29T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "693d1b02-f9c9-481b-a98e-7ff1cdaed094",
+   "rid": "TW3505902A",
+   "name": "中油光騏加油站",
+   "city": "苗栗縣",
+   "district": "竹南鎮",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-11-30T02:00:00Z",
+    "end": "2026-11-30T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "7163b5af-736d-4dd0-82bd-01a236edd449",
+   "rid": "TW8045301A",
+   "name": "全聯鼓山明誠店站A",
+   "city": "高雄市",
+   "district": "鼓山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 5
+   },
+   "maint": {
+    "reason": 5,
+    "start": "2026-12-29T01:00:00Z",
+    "end": "2026-12-29T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "9689b61a-4761-4d4b-8920-a4c56cbd66ae",
+   "rid": "TW3505001A",
+   "name": "7-ELEVEN 竹圍仔店站",
+   "city": "苗栗縣",
+   "district": "竹南鎮",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-11-30T06:00:00Z",
+    "end": "2026-11-30T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "d49f55cb-56b7-4fbd-8587-c473f9a59487",
+   "rid": "TW3026202A",
+   "name": "全家竹北新光店站",
+   "city": "新竹縣",
+   "district": "竹北市",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-11-30T02:00:00Z",
+    "end": "2026-11-30T06:00:00Z",
+    "state_raw": 1
+   }
+  }
+ ]
+}
