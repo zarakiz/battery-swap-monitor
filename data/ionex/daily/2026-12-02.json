@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-02",
+ "network": "ionex",
+ "total": 2333,
+ "active": 2320,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "4647",
+   "rid": "es-ionex-1764730655412-oxswqeguxn",
+   "name": "台北-康達盛通桂林店",
+   "city": "台北市",
+   "district": "萬華區",
+   "fields": [
+    "lat",
+    "lng"
+   ],
+   "before": {
+    "lat": 25.03772,
+    "lng": 121.50525
+   },
+   "after": {
+    "lat": 25.03823,
+    "lng": 121.50529
+   }
+  }
+ ]
+}
