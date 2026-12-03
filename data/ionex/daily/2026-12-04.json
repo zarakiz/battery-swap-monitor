@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-04",
+ "network": "ionex",
+ "total": 2329,
+ "active": 2316,
+ "added_count": 0,
+ "removed_count": 4,
+ "changed_count": 1,
+ "added": [],
+ "removed": [
+  {
+   "id": "1364",
+   "rid": "a547e752",
+   "name": "嘉義-蕭賜彥診所",
+   "address": "嘉義縣民雄鄉建國路三段252號",
+   "city": "嘉義縣",
+   "district": "民雄鄉",
+   "zip": "621",
+   "lat": 23.52616,
+   "lng": 120.43912,
+   "state": 1,
+   "h24": true,
+   "hours": "24小時營業"
+  },
+  {
+   "id": "1946",
+   "rid": "d8475933",
+   "name": "桃園-中油生曜站加油站",
+   "address": "桃園市龍潭區中豐路117號",
+   "city": "桃園市",
+   "district": "龍潭區",
+   "zip": "325",
+   "lat": 24.87274,
+   "lng": 121.21352,
+   "state": 1,
+   "h24": false,
+   "hours": "週一:06:00-23:59、週二:06:00-23:59、週三:06:00-23:59、週四:06:00-23:59、週五:06:00-23:59、週六:06:00-23:59、週日:06:00-23:59"
+  },
+  {
+   "id": "643",
+   "rid": "50722f58",
+   "name": "台中-鳴昇機車行",
+   "address": "台中市北屯區東光里東山路一段49之6號",
+   "city": "台中市",
+   "district": "北屯區",
+   "zip": "406",
+   "lat": 24.17013,
+   "lng": 120.70104,
+   "state": 1,
+   "h24": true,
+   "hours": "24小時營業",
+   "istatus": "AUTO"
+  },
+  {
+   "id": "683",
+   "rid": "9339b6c2",
+   "name": "台南-忠益車業有限公司",
+   "address": "台南市歸仁區保大路3段219號",
+   "city": "台南市",
+   "district": "歸仁區",
+   "zip": "711",
+   "lat": 22.99734,
+   "lng": 120.27676,
+   "state": 1,
+   "h24": true,
+   "hours": "24小時營業",
+   "istatus": "AUTO"
+  }
+ ],
+ "changed": [
+  {
+   "id": "4631",
+   "rid": "es-ionex-1794205734532-bfwsgbpuzl",
+   "name": "台北-康達盛通重慶店(2F)",
+   "city": "台北市",
+   "district": "大同區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}
