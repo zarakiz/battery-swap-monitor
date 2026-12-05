@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-06",
+ "network": "gogoro",
+ "total": 4039,
+ "active": 4006,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 12,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "136d3908-8c35-46f9-824f-adf393439891",
+   "rid": "TW3007206A",
+   "name": "U-POWER 新竹東區慈祥站A",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-09T02:00:00Z",
+    "end": "2026-12-09T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "429f1981-6b70-4341-896e-559939f71edf",
+   "rid": "TW3005102B",
+   "name": "新竹市中正路226巷路邊停車場站B",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-07T02:00:00Z",
+    "end": "2026-12-07T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "4629eada-1b3a-43f1-881f-09ba94def75a",
+   "rid": "TW3034802A",
+   "name": "中油長安加油站",
+   "city": "新竹縣",
+   "district": "湖口鄉",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-11T02:00:00Z",
+    "end": "2026-12-11T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "7b3d039c-fd7b-46fb-a05d-15c6082cf3cd",
+   "rid": "TW3034801A",
+   "name": "中油順興加油站",
+   "city": "新竹縣",
+   "district": "湖口鄉",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-11T02:00:00Z",
+    "end": "2026-12-11T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "8b825c32-0c7f-4e8f-ad46-4306737573f2",
+   "rid": "TW3007701A",
+   "name": "中油辰鴻加油站",
+   "city": "新竹縣",
+   "district": "寶山鄉",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-10T02:00:00Z",
+    "end": "2026-12-10T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "9f799daa-0735-49dc-9e98-df2ea31288b9",
+   "rid": "TW3007003A",
+   "name": "中油公道五加油站",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-09T06:00:00Z",
+    "end": "2026-12-09T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "c013f29a-2748-47f2-8489-b66e5918a065",
+   "rid": "TW3007801A",
+   "name": "聯發科技園區站A",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-10T02:00:00Z",
+    "end": "2026-12-10T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "e1e01665-f377-4596-a042-ebdd319f9ec3",
+   "rid": "TW3004602A",
+   "name": "台溪里民集會所站A",
+   "city": "新竹市",
+   "district": "北區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-07T06:00:00Z",
+    "end": "2026-12-07T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "e9e4450d-e0c1-43b1-8b39-7b8adf610bc3",
+   "rid": "TW3054502A",
+   "name": "全家新埔水源店站",
+   "city": "新竹縣",
+   "district": "新埔鎮",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-07T02:00:00Z",
+    "end": "2026-12-07T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "ebb44496-f67b-4f2b-b8f9-4835ac4eb747",
+   "rid": "TW3007204A",
+   "name": "全聯新竹關新西店站",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-09T02:00:00Z",
+    "end": "2026-12-09T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "eda667be-8363-4dd1-9e3a-afa0e31e0c6a",
+   "rid": "TW9614301A",
+   "name": "中油三仙台加油站",
+   "city": "台東縣",
+   "district": "成功鎮",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-05T17:00:00Z",
+    "end": "2026-12-08T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "fe4e4472-6fd2-4e1d-a060-daa407b3f69d",
+   "rid": "TW3044402A",
+   "name": "明新科技大學站A",
+   "city": "新竹縣",
+   "district": "新豐鄉",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-08T02:00:00Z",
+    "end": "2026-12-08T06:00:00Z",
+    "state_raw": 1
+   }
+  }
+ ]
+}
