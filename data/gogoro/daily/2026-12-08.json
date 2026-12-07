@@ -1,0 +1,812 @@
+{
+ "date": "2026-12-08",
+ "network": "gogoro",
+ "total": 4037,
+ "active": 4002,
+ "added_count": 0,
+ "removed_count": 2,
+ "changed_count": 31,
+ "added": [],
+ "removed": [
+  {
+   "id": "020b106f-01a2-4a17-96cd-50672eee5700",
+   "rid": "TW3207301B",
+   "name": "中華電信內壢服務中心站B",
+   "address": "桃園市中壢區興仁路一段188號(近興仁路一段/遠東路口)",
+   "city": "桃園市",
+   "district": "中壢區",
+   "zip": "32073",
+   "lat": 24.969019,
+   "lng": 121.262072,
+   "state": 1,
+   "state_raw": 1,
+   "reason": null,
+   "h24": true,
+   "hours": "24 小時營業"
+  },
+  {
+   "id": "5909b2e0-f51e-4152-8589-a2775efbf097",
+   "rid": "TW3664301A",
+   "name": "中油福員加油站",
+   "address": "苗栗縣銅鑼鄉中平131-5號(近奧得卡傢俱有限公司)",
+   "city": "苗栗縣",
+   "district": "銅鑼鄉",
+   "zip": "36643",
+   "lat": 24.500426,
+   "lng": 120.810514,
+   "state": 0,
+   "state_raw": 98,
+   "reason": null,
+   "h24": false,
+   "hours": "每日 06:00~24:00"
+  }
+ ],
+ "changed": [
+  {
+   "id": "0637768e-8a71-4bee-9cee-85a56994f3c3",
+   "rid": "TW3245402A",
+   "name": "中油鎮江加油站",
+   "city": "桃園市",
+   "district": "平鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-04T09:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "1286276d-19c7-4d8b-b4f5-39a19e538ce7",
+   "rid": "TW9544201A",
+   "name": "中油初鹿加油站",
+   "city": "台東縣",
+   "district": "卑南鄉",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T11:00:00Z",
+    "end": "2026-12-14T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "1fd9f6fc-abe2-484c-885d-d5e89cee59d7",
+   "rid": "TW5405701A",
+   "name": "萬家福南投店站",
+   "city": "南投縣",
+   "district": "南投市",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T01:30:00Z",
+    "maint_end": "2026-12-07T05:30:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "2587f806-9d42-4ad5-9b77-ba6adebc5e2f",
+   "rid": "TW1124603C",
+   "name": "第一銀行北投分行站C",
+   "city": "台北市",
+   "district": "北投區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T12:00:00Z",
+    "end": "2026-12-09T12:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "2701a92b-4ba8-43be-91e3-37d4ae9a9491",
+   "rid": "TW3254301A",
+   "name": "HiLife 桃縣龍吟店站",
+   "city": "桃園市",
+   "district": "龍潭區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T01:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "283febac-5dc9-4deb-906b-bcdba426dfae",
+   "rid": "TW3205503A",
+   "name": "桃園市中壢國民運動中心站A",
+   "city": "桃園市",
+   "district": "中壢區",
+   "fields": [
+    "lat",
+    "lng",
+    "state",
+    "state_raw"
+   ],
+   "before": {
+    "lat": 24.964133,
+    "lng": 121.215599,
+    "state": 0,
+    "state_raw": 100
+   },
+   "after": {
+    "lat": 24.964301,
+    "lng": 121.215938,
+    "state": 1,
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "2de7d6db-c91d-4db5-b664-94087293d0dc",
+   "rid": "TW6085701A",
+   "name": "久井中庄加油站",
+   "city": "嘉義縣",
+   "district": "水上鄉",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T01:30:00Z",
+    "maint_end": "2026-12-07T08:30:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "4101c38d-3d3f-40ad-82ef-ca905fda30fb",
+   "rid": "TW9734302A",
+   "name": "全聯吉安自強店站A",
+   "city": "花蓮縣",
+   "district": "吉安鄉",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:00:00Z",
+    "maint_end": "2026-12-07T05:30:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "429f1981-6b70-4341-896e-559939f71edf",
+   "rid": "TW3005102B",
+   "name": "新竹市中正路226巷路邊停車場站B",
+   "city": "新竹市",
+   "district": "東區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:00:00Z",
+    "maint_end": "2026-12-07T06:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "560e5571-837f-4dc2-a368-3b78451b5e80",
+   "rid": "TW7005501A",
+   "name": "臺南環河街停車場站",
+   "city": "台南市",
+   "district": "中西區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T06:30:00Z",
+    "end": "2026-12-08T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "5a47153a-42a8-4b6e-8b5f-dd60ad6e8b71",
+   "rid": "TW7106101A",
+   "name": "7-ELEVEN 安興店站",
+   "city": "台南市",
+   "district": "永康區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-06T00:30:00Z",
+    "maint_end": "2026-12-08T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "5d958ec4-569e-4323-aaf5-c2f266fb3c26",
+   "rid": "TW4076101A",
+   "name": "HiLife 台中愛萊店站",
+   "city": "台中市",
+   "district": "西屯區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T01:30:00Z",
+    "maint_end": "2026-12-07T05:30:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "68a54d17-a284-4adc-b3ec-acf617e18be7",
+   "rid": "TW1126802A",
+   "name": "台北捷運新北投站A",
+   "city": "台北市",
+   "district": "北投區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T03:00:00Z",
+    "end": "2026-12-09T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "6a88b66a-755b-45a4-9b14-b6ce102375c9",
+   "rid": "TW9054501A",
+   "name": "台糖土庫加油站",
+   "city": "屏東縣",
+   "district": "里港鄉",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 9,
+    "maint_start": "2026-11-30T10:00:00Z",
+    "maint_end": "2026-12-31T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "738a813c-8db3-4dc0-8e62-8b5acf048fb3",
+   "rid": "TW2425002C",
+   "name": "A4 新莊副都心站C",
+   "city": "新北市",
+   "district": "新莊區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T18:00:00Z",
+    "end": "2026-12-10T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "78a2b673-44d2-4d8c-842c-5760624463c4",
+   "rid": "TW7095802A",
+   "name": "安南區自辦重劃廣停1停車場站A",
+   "city": "台南市",
+   "district": "安南區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-06T19:30:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "80680af7-1da6-4c43-91f6-dccdb7e91efc",
+   "rid": "TW7107402A",
+   "name": "7-ELEVEN 永嘉店站A",
+   "city": "台南市",
+   "district": "永康區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:00:00Z",
+    "maint_end": "2026-12-07T05:30:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "8419c06c-4e73-4819-baf4-7f76cd4d19c5",
+   "rid": "TW9744201A",
+   "name": "中油豐濱加油站",
+   "city": "花蓮縣",
+   "district": "豐濱鄉",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-06T10:00:00Z",
+    "maint_end": "2026-12-08T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "a1a66703-1d03-4d53-be2c-d52d417c4945",
+   "rid": "TW4076406A",
+   "name": "Gogoro 西屯台灣大道門市站",
+   "city": "台中市",
+   "district": "西屯區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T05:30:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "a1a79410-f9a3-4524-9eee-44b2c2cdfedf",
+   "rid": "TW2394102A",
+   "name": "新北市鶯歌區公所站A",
+   "city": "新北市",
+   "district": "鶯歌區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "b0dc8bd9-c1e0-4b16-811f-0a2c4867858a",
+   "rid": "TW2394102B",
+   "name": "新北市鶯歌區公所站B",
+   "city": "新北市",
+   "district": "鶯歌區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "b6532860-08fe-4155-ab09-20278e3f2ac8",
+   "rid": "TW3254601A",
+   "name": "桃園市客家文化館站",
+   "city": "桃園市",
+   "district": "龍潭區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T01:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "b8e7ff8d-ce10-40de-860d-0dc6c5701ba7",
+   "rid": "TW5405702A",
+   "name": "南投縣三和停車場站A",
+   "city": "南投縣",
+   "district": "南投市",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T05:30:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "c3d9b529-3b74-4c2e-a6f2-6500967d3cb7",
+   "rid": "TW4214101A",
+   "name": "全家后里新中興店站A",
+   "city": "台中市",
+   "district": "后里區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T01:30:00Z",
+    "maint_end": "2026-12-07T05:30:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "d125bd25-6b0e-4251-8ef5-920674b002d3",
+   "rid": "TW3304403A",
+   "name": "7-ELEVEN 新莊伯店站",
+   "city": "桃園市",
+   "district": "桃園區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T20:00:00Z",
+    "end": "2026-12-08T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "e1e01665-f377-4596-a042-ebdd319f9ec3",
+   "rid": "TW3004602A",
+   "name": "台溪里民集會所站A",
+   "city": "新竹市",
+   "district": "北區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T06:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "e9e4450d-e0c1-43b1-8b39-7b8adf610bc3",
+   "rid": "TW3054502A",
+   "name": "全家新埔水源店站",
+   "city": "新竹縣",
+   "district": "新埔鎮",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "ee8ee32b-fd18-4204-ae7b-3d5b2ca20db9",
+   "rid": "TW2425701A",
+   "name": "中油新樹加油站A",
+   "city": "新北市",
+   "district": "新莊區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-06T03:30:00Z",
+    "maint_end": "2026-12-08T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "f14b9082-36b1-4ec8-a19b-c784dcbbae9d",
+   "rid": "TW7174301A",
+   "name": "全家台南仁德仁紡店站A",
+   "city": "台南市",
+   "district": "仁德區",
+   "fields": [
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "reason": 2,
+    "maint_start": "2026-12-07T02:30:00Z",
+    "maint_end": "2026-12-07T06:00:00Z"
+   },
+   "after": {
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "f714a11e-5a5a-4f03-8e55-76550c20a5f9",
+   "rid": "TW1045901A",
+   "name": "中油新生北路加油站",
+   "city": "台北市",
+   "district": "中山區",
+   "fields": [
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "maint_start": "2026-12-04T08:00:00Z",
+    "maint_end": "2026-12-07T10:00:00Z"
+   },
+   "after": {
+    "maint_start": "2026-12-07T10:00:00Z",
+    "maint_end": "2026-12-08T10:00:00Z"
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T10:00:00Z",
+    "end": "2026-12-08T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "fa227fd2-249f-404e-8ae8-512536f9e853",
+   "rid": "TW1047202A",
+   "name": "臺北市新生公園停車場站",
+   "city": "台北市",
+   "district": "中山區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-07T18:30:00Z",
+    "end": "2026-12-10T10:00:00Z",
+    "state_raw": 98
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-08",
+ "network": "ionex",
+ "total": 2329,
+ "active": 2316,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "665",
+   "rid": "16407000000",
+   "name": "台北-進揚機車行",
+   "city": "台北市",
+   "district": "大同區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}
