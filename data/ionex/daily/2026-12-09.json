@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-09",
+ "network": "ionex",
+ "total": 2329,
+ "active": 2316,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "1888",
+   "rid": "d1a2f703",
+   "name": "台南-佶鼎車業",
+   "city": "台南市",
+   "district": "永康區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}
