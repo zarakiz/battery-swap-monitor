@@ -9,7 +9,7 @@
    "changed": 0
   }
  ],
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "parts": 25,
  "networks": {
   "gogoro": {
@@ -510,6 +510,14 @@
      "added": 0,
      "removed": 0,
      "changed": 29
+    },
+    {
+     "date": "2026-12-10",
+     "total": 4037,
+     "active": 4005,
+     "added": 0,
+     "removed": 0,
+     "changed": 32
     }
    ],
    "parts": 29,
@@ -1376,6 +1384,14 @@
      "added": 0,
      "removed": 0,
      "changed": 1
+    },
+    {
+     "date": "2026-12-10",
+     "total": 2329,
+     "active": 2316,
+     "added": 0,
+     "removed": 0,
+     "changed": 0
     }
    ],
    "parts": 14,
