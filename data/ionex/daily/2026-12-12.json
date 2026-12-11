@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-12",
+ "network": "ionex",
+ "total": 2327,
+ "active": 2314,
+ "added_count": 0,
+ "removed_count": 2,
+ "changed_count": 0,
+ "added": [],
+ "removed": [
+  {
+   "id": "813",
+   "rid": "e2ac4e31",
+   "name": "新北-板橋篤行路三段站",
+   "address": "新北市板橋區篤行路3段玉平巷68弄4號",
+   "city": "新北市",
+   "district": "板橋區",
+   "zip": "220",
+   "lat": 24.98625,
+   "lng": 121.42775,
+   "state": 1,
+   "h24": true,
+   "hours": "24小時營業",
+   "istatus": "AUTO"
+  },
+  {
+   "id": "988",
+   "rid": "0c7b9ead",
+   "name": "台中-豐原自強街站",
+   "address": "台中市豐原區自強街42之1號",
+   "city": "台中市",
+   "district": "豐原區",
+   "zip": "420",
+   "lat": 24.24825,
+   "lng": 120.72457,
+   "state": 1,
+   "h24": true,
+   "hours": "24小時營業",
+   "istatus": "AUTO"
+  }
+ ],
+ "changed": []
+}
