@@ -76,15 +76,16 @@ function initTheme() {
 }
 
 /* ---------- 資料 ---------- */
-async function loadAll() {
+/* 先抓 manifest 就能畫每日卡片：日期、縣市都在 manifest 裡，不必等 trends。
+   trends 只給統計與趨勢圖用，改並行抓、背景等，首屏不用排隊等它。 */
+async function loadManifest() {
   S.manifest = await (await fetch('data/manifest.json')).json();
   $('#updatedAt').textContent = S.manifest.updated || '—';
   const dateSet = new Set();
   for (const n of NETS) {
-    const t = await (await fetch(`data/${n.id}/trends.json`)).json();
-    S.T[n.id] = t;
     S.dailyCache[n.id] = {};
-    t.dates.forEach(d => dateSet.add(d));
+    // manifest 各網絡的 days 日期與 trends.json 的 dates 完全一致
+    ((S.manifest.networks[n.id] || {}).days || []).forEach(d => dateSet.add(d.date));
     const c = (S.manifest.networks[n.id] || {}).cities || {};
     for (const [city, dists] of Object.entries(c)) {
       S.cities[city] = [...new Set([...(S.cities[city] || []), ...dists])].sort(cmpStroke);
@@ -100,6 +101,14 @@ async function loadAll() {
   a.min = S.dates[0]; a.max = S.dates[S.dates.length - 1];
   b.min = S.dates[0]; b.max = S.dates[S.dates.length - 1];
   a.value = S.dates[0]; b.value = S.dates[S.dates.length - 1];
+}
+
+/* 兩家 trends 並行抓（之前是一個等一個）；失敗時拋錯，由呼叫端決定只少統計與圖表 */
+async function loadTrends() {
+  const ts = await Promise.all(
+    NETS.map(n => fetch(`data/${n.id}/trends.json`).then(r => r.json())));
+  NETS.forEach((n, i) => { S.T[n.id] = ts[i]; });
+  S.trendsOk = true;
 }
 
 function currentDates() {
@@ -123,8 +132,9 @@ function aligned(net, key) {
 async function getDaily(net, date) {
   const cache = S.dailyCache[net];
   if (!(date in cache)) {
-    // 只請求該網絡 trends.json 確實涵蓋的日期，避免 404
-    if (S.T[net] && S.T[net].dates.includes(date)) {
+    // 日期來自 manifest（與 trends 的 dates 一致），不必等 trends 到齊；
+    // 個別網絡缺該日 daily 時 fetch 會 404，r.ok 判斷後記 null，不報錯。
+    if (S.dates.includes(date)) {
       const r = await fetch(`data/${net}/daily/${date}.json`);
       cache[date] = r.ok ? await r.json() : null;
     } else {
@@ -191,6 +201,7 @@ function chartDefaults() {
 
 function renderCharts(dates) {
   if (!window.Chart) return;
+  if (!S.trendsOk) return; // trends 未到齊時不畫圖（首屏分段載入期間可能被切換主題觸發）
   Object.values(S.charts).forEach(c => c.destroy());
   S.charts = {};
   const light = isLight();
@@ -528,8 +539,8 @@ async function render() {
   const dates = currentDates();
   if (!dates.length) return;
   updateSummary();
-  renderStats(dates);
-  renderCharts(dates);
+  // trends 若尚未到齊（或抓失敗），先只畫每日卡片，統計與圖表等 trends 到再補
+  if (S.trendsOk) { renderStats(dates); renderCharts(dates); }
   await renderFeed(dates);
 }
 
@@ -846,7 +857,16 @@ async function loadVisitorCount() {
   chartDefaults();
   bindUI();
   loadVisitorCount(); // 不阻塞主流程，失敗靜默
-  await loadAll();
+  await loadManifest();
   setupStickyFilters();
-  await render();
+  // 首屏分兩段：先用 manifest + daily JSON 畫每日卡片（不等 trends），
+  // trends 並行抓、到齊後再補統計數字與趨勢圖。
+  const dates = currentDates();
+  const trendsP = loadTrends().catch(() => { S.trendsOk = false; });
+  if (dates.length) {
+    updateSummary();
+    await renderFeed(dates);
+  }
+  await trendsP;
+  if (S.trendsOk && dates.length) { renderStats(dates); renderCharts(dates); }
 })();
