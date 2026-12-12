@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-13",
+ "network": "ionex",
+ "total": 2327,
+ "active": 2314,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "3884",
+   "rid": "0f775166",
+   "name": "新北-來成車業",
+   "city": "新北市",
+   "district": "永和區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}

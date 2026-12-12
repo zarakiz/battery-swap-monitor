@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-13",
+ "network": "gogoro",
+ "total": 4038,
+ "active": 4007,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 3,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "17440fe0-5560-460c-9f53-583b8f05ed58",
+   "rid": "TW6004103A",
+   "name": "Gogoro 嘉義中山店站A",
+   "city": "嘉義市",
+   "district": "西區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-11T14:00:00Z",
+    "maint_end": "2026-12-12T04:30:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "51fec953-4c47-407e-a000-5f2d301b9e17",
+   "rid": "TW2534101A",
+   "name": "新北市白沙灣遊客中心站",
+   "city": "新北市",
+   "district": "石門區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-12T18:00:00Z",
+    "end": "2026-12-15T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "7bae8a4f-8daa-43ab-a369-efbcafb9272e",
+   "rid": "TW2684401A",
+   "name": "中油羅東加油站",
+   "city": "宜蘭縣",
+   "district": "五結鄉",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-12T18:00:00Z",
+    "end": "2026-12-14T10:00:00Z",
+    "state_raw": 98
+   }
+  }
+ ]
+}
