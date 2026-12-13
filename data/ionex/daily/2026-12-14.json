@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-14",
+ "network": "ionex",
+ "total": 2327,
+ "active": 2314,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "1521",
+   "rid": "ed451c04",
+   "name": "基隆-達成車業",
+   "city": "基隆市",
+   "district": "安樂區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}
