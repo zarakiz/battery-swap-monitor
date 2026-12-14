@@ -79,7 +79,12 @@ function initTheme() {
 /* 先抓 manifest 就能畫每日卡片：日期、縣市都在 manifest 裡，不必等 trends。
    trends 只給統計與趨勢圖用，改並行抓、背景等，首屏不用排隊等它。 */
 async function loadManifest() {
-  S.manifest = await (await fetch('data/manifest.json')).json();
+  // manifest 是整頁的起點，失敗就重試一次（部署偶發空檔案時還有機會）
+  try {
+    S.manifest = await (await fetch('data/manifest.json')).json();
+  } catch (e) {
+    S.manifest = await (await fetch('data/manifest.json')).json();
+  }
   $('#updatedAt').textContent = S.manifest.updated || '—';
   const dateSet = new Set();
   for (const n of NETS) {
@@ -135,8 +140,11 @@ async function getDaily(net, date) {
     // 日期來自 manifest（與 trends 的 dates 一致），不必等 trends 到齊；
     // 個別網絡缺該日 daily 時 fetch 會 404，r.ok 判斷後記 null，不報錯。
     if (S.dates.includes(date)) {
-      const r = await fetch(`data/${net}/daily/${date}.json`);
-      cache[date] = r.ok ? await r.json() : null;
+      // 個別 daily 抓失敗（404、空檔案、解析錯誤）只少那一天，不能拖垮整頁
+      try {
+        const r = await fetch(`data/${net}/daily/${date}.json`);
+        cache[date] = r.ok ? await r.json() : null;
+      } catch (e) { cache[date] = null; }
     } else {
       cache[date] = null;
     }
@@ -863,10 +871,11 @@ async function loadVisitorCount() {
   // trends 並行抓、到齊後再補統計數字與趨勢圖。
   const dates = currentDates();
   const trendsP = loadTrends().catch(() => { S.trendsOk = false; });
-  if (dates.length) {
-    updateSummary();
-    await renderFeed(dates);
-  }
+  // 每日卡片與統計/圖表互不等待：任一邊失敗或卡住都不拖垮另一邊
+  const feedP = dates.length
+    ? (updateSummary(), renderFeed(dates).catch(() => {}))
+    : Promise.resolve();
   await trendsP;
   if (S.trendsOk && dates.length) { renderStats(dates); renderCharts(dates); }
+  await feedP;
 })();
