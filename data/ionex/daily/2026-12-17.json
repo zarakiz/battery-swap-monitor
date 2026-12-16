@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-17",
+ "network": "ionex",
+ "total": 2326,
+ "active": 2313,
+ "added_count": 0,
+ "removed_count": 1,
+ "changed_count": 0,
+ "added": [],
+ "removed": [
+  {
+   "id": "3909",
+   "rid": "72629b05",
+   "name": "高雄-全聯左營自由二店",
+   "address": "高雄市左營區自由二路325之1號",
+   "city": "高雄市",
+   "district": "左營區",
+   "zip": "813",
+   "lat": 22.66379,
+   "lng": 120.30825,
+   "state": 1,
+   "h24": true,
+   "hours": "24小時營業",
+   "istatus": "AUTO"
+  }
+ ],
+ "changed": []
+}
