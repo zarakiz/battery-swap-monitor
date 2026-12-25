@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-26",
+ "network": "gogoro",
+ "total": 4043,
+ "active": 4012,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 7,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "08180132-04a6-4a2b-9878-6ade516d3609",
+   "rid": "TW1128301A",
+   "name": "振興公園地下停車場B1F站A",
+   "city": "台北市",
+   "district": "北投區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 9,
+    "maint_start": "2026-12-22T04:30:00Z",
+    "maint_end": "2026-12-25T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "24c2a167-fb7f-4b3c-8d27-8dfe964caee9",
+   "rid": "TW9584101A",
+   "name": "中油池上加油站",
+   "city": "台東縣",
+   "district": "池上鄉",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-29T02:00:00Z",
+    "end": "2026-12-29T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "2727a0e4-33b2-413e-82a9-eabff944b862",
+   "rid": "TW1128301B",
+   "name": "振興公園地下停車場B1F站B",
+   "city": "台北市",
+   "district": "北投區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 9,
+    "maint_start": "2026-12-22T04:30:00Z",
+    "maint_end": "2026-12-25T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "51fec953-4c47-407e-a000-5f2d301b9e17",
+   "rid": "TW2534101A",
+   "name": "新北市白沙灣遊客中心站",
+   "city": "新北市",
+   "district": "石門區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-25T14:30:00Z",
+    "end": "2026-12-28T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "585d41e5-4d7a-44e6-989f-e7d5f8293dd7",
+   "rid": "TW7045503A",
+   "name": "賢北街公有路外停車場站",
+   "city": "台南市",
+   "district": "北區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-24T19:30:00Z",
+    "maint_end": "2026-12-28T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "b2f0de41-b770-4f27-97ab-e9b47fc732e1",
+   "rid": "TW9834102A",
+   "name": "臺鐵花蓮富里車站",
+   "city": "花蓮縣",
+   "district": "富里鄉",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-30T02:30:00Z",
+    "end": "2026-12-30T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "ee67ba74-8b06-4794-9d86-6412f31f87b4",
+   "rid": "TW2344805B",
+   "name": "新北市環河東路二段站B",
+   "city": "新北市",
+   "district": "永和區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-25T00:00:00Z",
+    "end": "2026-12-29T10:00:00Z",
+    "state_raw": 98
+   }
+  }
+ ]
+}
