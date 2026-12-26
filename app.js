@@ -879,3 +879,30 @@ async function loadVisitorCount() {
   if (S.trendsOk && dates.length) { renderStats(dates); renderCharts(dates); }
   await feedP;
 })();
+
+/* ── 右下角上下指標 ─────────────────────── */
+(function setupScrollNav() {
+  const nav = document.getElementById('scrollNav');
+  if (!nav) return;
+  const btnTop = document.getElementById('navTop');
+  const btnBottom = document.getElementById('navBottom');
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let ticking = false;
+  function update() {
+    ticking = false;
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const y = scrollY;
+    nav.classList.toggle('show', y > 240);
+    btnTop.classList.toggle('off', y <= 4);
+    btnBottom.classList.toggle('off', y >= max - 4);
+  }
+  addEventListener('scroll', () => {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  addEventListener('resize', update);
+  update();
+  btnTop.addEventListener('click', () =>
+    scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
+  btnBottom.addEventListener('click', () =>
+    scrollTo({ top: document.documentElement.scrollHeight, behavior: reduceMotion ? 'auto' : 'smooth' }));
+})();

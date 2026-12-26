@@ -516,3 +516,40 @@ footer{border-top:1px solid var(--line-soft);padding:26px 0 40px;color:var(--fai
 /* ── 明亮主題微調 ─────────────────────── */
 [data-theme="light"] .card{box-shadow:0 8px 24px rgba(28,35,27,.08)}
 [data-theme="light"] .logo{filter:drop-shadow(0 2px 8px rgba(77,124,15,.25))}
+
+/* ── 右下角上下指標 ─────────────────────── */
+.scrollnav{
+  position:fixed;right:18px;bottom:18px;z-index:200;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  opacity:0;transform:translateY(18px);pointer-events:none;
+  transition:opacity .35s ease,transform .45s cubic-bezier(.22,1,.36,1);
+}
+.scrollnav.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.scrollnav button{
+  width:44px;height:44px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--card);color:var(--ink);
+  border:1px solid var(--line);
+  box-shadow:0 6px 20px rgba(0,0,0,.35);
+  backdrop-filter:blur(8px);
+  opacity:0;transform:translateY(10px) scale(.85);
+  transition:opacity .3s ease,transform .4s cubic-bezier(.34,1.56,.64,1),
+             border-color .2s ease,color .2s ease;
+}
+.scrollnav.show button{opacity:1;transform:translateY(0) scale(1)}
+.scrollnav.show button:nth-child(1){transition-delay:.02s}
+.scrollnav.show button:nth-child(2){transition-delay:.09s}
+.scrollnav button svg{width:18px;height:18px;transition:transform .25s ease}
+.scrollnav button:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-2px) scale(1.05)}
+.scrollnav button:active{transform:scale(.92);transition-duration:.08s}
+.scrollnav #navTop:hover svg{transform:translateY(-2px)}
+.scrollnav #navBottom:hover svg{transform:translateY(2px)}
+.scrollnav button.off{opacity:.32;pointer-events:none}
+[data-theme="light"] .scrollnav button{box-shadow:0 6px 20px rgba(28,35,27,.18)}
+@media (prefers-reduced-motion:reduce){
+  .scrollnav,.scrollnav button,.scrollnav button svg{transition:none}
+}
+@media (max-width:640px){
+  .scrollnav{right:14px;bottom:14px}
+  .scrollnav button{width:42px;height:42px}
+}
