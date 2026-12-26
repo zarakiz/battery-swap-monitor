@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-27",
+ "network": "ionex",
+ "total": 2326,
+ "active": 2313,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "3775",
+   "rid": "93ba71a4",
+   "name": "嘉義-東區林森東路二站",
+   "city": "嘉義市",
+   "district": "東區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}
