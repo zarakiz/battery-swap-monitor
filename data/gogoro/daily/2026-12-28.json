@@ -1,0 +1,386 @@
+{
+ "date": "2026-12-28",
+ "network": "gogoro",
+ "total": 4043,
+ "active": 4009,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 16,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "17a5e36a-a810-4590-aacd-4f1fa78c3fef",
+   "rid": "TW2074401A",
+   "name": "新北市野柳地質公園站",
+   "city": "新北市",
+   "district": "萬里區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-29T05:00:00Z",
+    "end": "2026-12-29T07:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "1e29d3d1-c1a1-4948-9d74-96d77cf3fe49",
+   "rid": "TW2014301A",
+   "name": "孝德里民活動中心站",
+   "city": "基隆市",
+   "district": "信義區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-28T06:00:00Z",
+    "end": "2026-12-28T08:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "2fca382f-2d1a-451c-8bf5-3974a59d09be",
+   "rid": "TW2084601A",
+   "name": "新北市水尾停車場站",
+   "city": "新北市",
+   "district": "金山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-29T07:00:00Z",
+    "end": "2026-12-29T09:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "840da5d1-388e-4e75-9dce-1cd66658d3e2",
+   "rid": "TW2274401A",
+   "name": "新北市雙溪低碳鐵馬驛站",
+   "city": "新北市",
+   "district": "雙溪區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-28T08:00:00Z",
+    "end": "2026-12-28T10:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "9cf53fa3-c9a1-41f6-a86a-b9bcbe9489cd",
+   "rid": "TW1035201A",
+   "name": "建成公園地下停車場B1F站",
+   "city": "台北市",
+   "district": "大同區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-27T02:00:00Z",
+    "end": "2026-12-30T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "a8e83338-89fe-493e-90a5-1c965209262a",
+   "rid": "TW1055801A",
+   "name": "第一銀行延吉站A",
+   "city": "台北市",
+   "district": "松山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-31T02:00:00Z",
+    "end": "2026-12-31T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "b8cccc48-4dbb-4492-a930-6c95ac05d52c",
+   "rid": "TW1057401A",
+   "name": "民生配水池加壓站停車場站A",
+   "city": "台北市",
+   "district": "松山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-30T05:00:00Z",
+    "end": "2026-12-30T07:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "c144fb76-784d-4d77-b40b-40e3e82dccd7",
+   "rid": "TW2014503A",
+   "name": "基隆市信義區東安里里民活動中心站",
+   "city": "基隆市",
+   "district": "信義區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-28T04:00:00Z",
+    "end": "2026-12-28T06:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "c962acf2-adaa-4639-ab29-0d51363cefbb",
+   "rid": "TW2024803A",
+   "name": "基隆市中正區公所站A",
+   "city": "基隆市",
+   "district": "中正區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-29T02:00:00Z",
+    "end": "2026-12-29T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "d21abc86-06ab-44c1-9917-a2dc89198235",
+   "rid": "TW1058901A",
+   "name": "臺北民生郵局站",
+   "city": "台北市",
+   "district": "松山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-30T02:00:00Z",
+    "end": "2026-12-30T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "d768363a-4412-4c71-b87d-76a1c86f2380",
+   "rid": "TW1055801B",
+   "name": "第一銀行延吉站B",
+   "city": "台北市",
+   "district": "松山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-31T02:00:00Z",
+    "end": "2026-12-31T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "ee67ba74-8b06-4794-9d86-6412f31f87b4",
+   "rid": "TW2344805B",
+   "name": "新北市環河東路二段站B",
+   "city": "新北市",
+   "district": "永和區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7,
+    "maint_start": "2026-12-25T00:00:00Z",
+    "maint_end": "2026-12-29T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "f217794b-cd4c-4136-84b2-a071b634537b",
+   "rid": "TW2034101A",
+   "name": "臺鐵臺北貨運所基隆車站",
+   "city": "基隆市",
+   "district": "中山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-28T02:00:00Z",
+    "end": "2026-12-28T04:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "fa227fd2-249f-404e-8ae8-512536f9e853",
+   "rid": "TW1047202A",
+   "name": "臺北市新生公園停車場站",
+   "city": "台北市",
+   "district": "中山區",
+   "fields": [
+    "reason"
+   ],
+   "before": {
+    "reason": null
+   },
+   "after": {
+    "reason": 2
+   },
+   "maint": {
+    "reason": 2,
+    "start": "2026-12-30T07:00:00Z",
+    "end": "2026-12-30T09:00:00Z",
+    "state_raw": 1
+   }
+  },
+  {
+   "id": "fca979ea-1a63-4cce-b4c9-9d4f07d8d1e0",
+   "rid": "TW1114802A",
+   "name": "Gogoro 天母忠誠門市站",
+   "city": "台北市",
+   "district": "士林區",
+   "fields": [
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "maint_start": "2026-12-24T18:00:00Z",
+    "maint_end": "2026-12-28T10:00:00Z"
+   },
+   "after": {
+    "maint_start": "2026-12-27T02:00:00Z",
+    "maint_end": "2026-12-29T10:00:00Z"
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-27T02:00:00Z",
+    "end": "2026-12-29T10:00:00Z",
+    "state_raw": 98
+   }
+  },
+  {
+   "id": "fe2040fd-8562-49e1-8396-f6d36744f8a2",
+   "rid": "TW2034202A",
+   "name": "U-POWER 基隆中山站",
+   "city": "基隆市",
+   "district": "中山區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason"
+   ],
+   "before": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null
+   },
+   "after": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 7
+   },
+   "maint": {
+    "reason": 7,
+    "start": "2026-12-26T21:30:00Z",
+    "end": "2026-12-30T10:00:00Z",
+    "state_raw": 98
+   }
+  }
+ ]
+}
