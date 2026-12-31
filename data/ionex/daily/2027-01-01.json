@@ -1,0 +1,29 @@
+{
+ "date": "2027-01-01",
+ "network": "ionex",
+ "total": 2326,
+ "active": 2313,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 1,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "2946",
+   "rid": "4d330b30",
+   "name": "台南-葡枝企業有限公司",
+   "city": "台南市",
+   "district": "中西區",
+   "fields": [
+    "istatus"
+   ],
+   "before": {
+    "istatus": "AUTO"
+   },
+   "after": {
+    "istatus": null
+   }
+  }
+ ]
+}
