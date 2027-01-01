@@ -1,0 +1,461 @@
+{
+ "date": "2027-01-02",
+ "network": "gogoro",
+ "total": 4037,
+ "active": 4003,
+ "added_count": 0,
+ "removed_count": 0,
+ "changed_count": 16,
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "id": "01062e78-749d-4f7e-90b2-33b3b56c318d",
+   "rid": "TW8066106A",
+   "name": "中油台糖成功加油站",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T08:00:00Z",
+    "maint_end": "2027-01-01T01:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "0635d0af-550c-44d3-a941-ef7412a127f2",
+   "rid": "TW1108901A",
+   "name": "臺北市信義區富台里站A",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "08663aa4-85c3-42f6-b6ac-437935132f08",
+   "rid": "TW1105001A",
+   "name": "臺北市災害應變中心地下停車場B1F站",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "0957c52a-b56f-4edb-b31c-78ee7d3acea9",
+   "rid": "TW1105102A",
+   "name": "府前廣場地下停車場B1F站",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "2ed72ef6-1d9e-4d3c-88dd-7fe423e8eb74",
+   "rid": "TW8066108B",
+   "name": "U-POWER 高雄前鎮成功站B",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T07:00:00Z",
+    "maint_end": "2027-01-01T01:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "32cd5ded-1b4a-4fff-b78e-83a34e5675ed",
+   "rid": "TW8066107A",
+   "name": "中油台糖中華加油站",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T08:00:00Z",
+    "maint_end": "2027-01-01T01:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "3c6904d8-a73b-42cd-b9df-e8e55bf572a6",
+   "rid": "TW1107301B",
+   "name": "臺北市中山公園站B",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "585d41e5-4d7a-44e6-989f-e7d5f8293dd7",
+   "rid": "TW7045503A",
+   "name": "賢北街公有路外停車場站",
+   "city": "台南市",
+   "district": "北區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-29T08:00:00Z",
+    "maint_end": "2027-01-01T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "6e6392ab-4434-4f3c-adb9-42abe2af7976",
+   "rid": "TW1107301A",
+   "name": "臺北市中山公園站A",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "9a36189a-6ee5-47ae-a41e-b60a30fdbf06",
+   "rid": "TW7080101A",
+   "name": "台南永華市政中心站",
+   "city": "台南市",
+   "district": "安平區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T04:00:00Z",
+    "maint_end": "2027-01-01T10:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "9b19c92b-6adb-4bf4-91a3-86135867e443",
+   "rid": "TW1105801A",
+   "name": "Gogoro 瑞協社區店站",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "a20bcfca-3c17-471c-8b72-1d41119504ff",
+   "rid": "TW1104902B",
+   "name": "臺北市信義廣場站B",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "c3acd788-9726-45fc-8d8c-2e3604a06857",
+   "rid": "TW8066101B",
+   "name": "萬家福成功店站B",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T09:00:00Z",
+    "maint_end": "2027-01-01T01:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "cf3c1071-f42d-408d-9432-35821ac3a6c7",
+   "rid": "TW8066101A",
+   "name": "萬家福成功店站A",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T09:00:00Z",
+    "maint_end": "2027-01-01T01:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "d77225fe-c97f-4d06-88df-61f2d64a8a59",
+   "rid": "TW1104902A",
+   "name": "臺北市信義廣場站A",
+   "city": "台北市",
+   "district": "信義區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 8,
+    "maint_start": "2026-12-31T05:00:00Z",
+    "maint_end": "2027-01-01T04:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  },
+  {
+   "id": "debbb72e-45fd-4c4b-bafc-6c6babfa831e",
+   "rid": "TW8066108A",
+   "name": "U-POWER 高雄前鎮成功站A",
+   "city": "高雄市",
+   "district": "前鎮區",
+   "fields": [
+    "state",
+    "state_raw",
+    "reason",
+    "maint_start",
+    "maint_end"
+   ],
+   "before": {
+    "state": 0,
+    "state_raw": 98,
+    "reason": 4,
+    "maint_start": "2026-12-31T07:00:00Z",
+    "maint_end": "2027-01-01T01:00:00Z"
+   },
+   "after": {
+    "state": 1,
+    "state_raw": 1,
+    "reason": null,
+    "maint_start": null,
+    "maint_end": null
+   }
+  }
+ ]
+}
